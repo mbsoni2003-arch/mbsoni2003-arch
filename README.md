@@ -19,3 +19,8 @@ Founder of **[Mihir Automation](https://mihirautomation.in)** — building **M-I
 - **Pricing & Value:** [mihirautomation.in/pricing](https://mihirautomation.in/pricing)
 - **Winman Alternative Comparison:** [mihirautomation.in/winman-alternative](https://mihirautomation.in/winman-alternative)
 - **Official Releases & Checksums:** [mbsoni2003-arch/tax-suite-releases](https://github.com/mbsoni2003-arch/tax-suite-releases)
+
+### Up Next — Bharat Office (Canary Preview)
+Building a sovereign, pure-Rust desktop office suite (**Bharat Writer**, **Bharat Calc**, **Bharat Slides**) so Indians have a genuine, familiar option alongside **Microsoft Office** — completely offline. Early **Canary version** (not ready for daily production use yet), open to try and contribute!
+- **GitHub:** https://github.com/mbsoni2003-arch/bharat-office
+- **Portfolio & UI Screenshots:** https://mihirautomation.in/bharat-office
